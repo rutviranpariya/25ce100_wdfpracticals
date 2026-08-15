@@ -1,0 +1,19 @@
+StudentHub
+│
+├── Home
+│
+├── About Us
+│
+├── Register
+│
+├── Login
+│
+├── Dashboard
+│   ├── Profile
+│   ├── Events
+│   ├── Feedback
+│   └── Admin
+│
+├── Contact
+│
+└── FAQ
